@@ -39,7 +39,7 @@ class App {
     // 4. Initial Render (supports ?cat= query param)
     const urlParams = new URLSearchParams(window.location.search);
     const catParam = urlParams.get('cat');
-    if (catParam && ['kakko', 'barakhadi', 'numbers', 'all'].includes(catParam)) {
+    if (catParam && ['kakko', 'barakhadi', 'numbers', 'jodakshar', 'all'].includes(catParam)) {
       this.setCategory(catParam);
     } else {
       this.applyFilters();
@@ -145,8 +145,9 @@ class App {
         const enMatch = c.en && c.en.toLowerCase().includes(this.searchQuery);
         const nameMatch = c.name_gu && c.name_gu.includes(this.searchQuery);
         const nameEnMatch = c.name_en && c.name_en.toLowerCase().includes(this.searchQuery);
+        const compMatch = Array.isArray(c.components) && c.components.join('').includes(this.searchQuery);
         const numMatch = c.num !== undefined && String(c.num) === this.searchQuery;
-        return charMatch || enMatch || nameMatch || nameEnMatch || numMatch;
+        return charMatch || enMatch || nameMatch || nameEnMatch || compMatch || numMatch;
       });
     }
 
@@ -259,6 +260,9 @@ class App {
         subtitleEl.innerText = `Gujarati Numeral: ${item.num} (${item.name_en})`;
       } else if (item.category === 'barakhadi') {
         subtitleEl.innerText = `Barakhadi: Base '${item.base_char}' with Vowel '${item.vowel_sign || "A"}'`;
+      } else if (item.category === 'jodakshar') {
+        const parts = Array.isArray(item.components) ? item.components.join(' + ') : '';
+        subtitleEl.innerText = parts ? `Jodakshar Conjunct: ${parts}` : 'Jodakshar Conjunct (જોડાક્ષર)';
       } else {
         subtitleEl.innerText = `Kakko ${item.type === 'vowel' ? 'Vowel (સ્વર)' : 'Consonant (વ્યંજન)'}`;
       }

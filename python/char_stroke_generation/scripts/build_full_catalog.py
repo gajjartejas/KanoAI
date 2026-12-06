@@ -93,6 +93,13 @@ def main():
     with open(res_dir / "numerals" / "numerals.json", "r", encoding="utf-8") as f:
         numerals_data = json.load(f)
 
+    jodakshar_items: List[Dict] = []
+    jodakshar_json_path = res_dir / "jodakshar" / "jodakshar.json"
+    if jodakshar_json_path.exists():
+        with open(jodakshar_json_path, "r", encoding="utf-8") as f:
+            j_raw = json.load(f)
+        jodakshar_items = j_raw.get("items", j_raw) if isinstance(j_raw, dict) else j_raw
+
     catalog: List[Dict] = []
     bold_tasks: List[Tuple[str, str, str, str]] = []
 
@@ -242,10 +249,59 @@ def main():
             "stroke_count": count_strokes_in_svg(dest_ref)
         })
 
+    # 4. JODAKSHAR (62 conjuncts)
+    kano_jodakshar_audio = root.parent / "Kano" / "assets" / "audio" / "jodakshar"
+    docs_jodakshar_audio = docs_dir / "assets" / "audio" / "jodakshar"
+    docs_jodakshar_audio.mkdir(parents=True, exist_ok=True)
+
+    for j_item in jodakshar_items:
+        jid = j_item["id"]
+        char_str = j_item["cluster"]
+        roman = j_item.get("romanization", "").lower()
+        src_ref = str(templates_dir / "jodakshar" / f"{jid}_{roman}.svg")
+        if not os.path.exists(src_ref):
+            continue
+
+        rel_ref = f"assets/svgs/ref/jodakshar/{jid}_{roman}.svg"
+        rel_bold = f"assets/svgs/bold/jodakshar/{jid}_{roman}.svg"
+        dest_ref = str(docs_dir / rel_ref)
+        dest_bold = str(docs_dir / rel_bold)
+
+        # Copy letter audio from Kano app assets or resources/jodakshar/audio
+        audio_filename = f"{jid}_{roman}.mp3"
+        dest_audio = docs_jodakshar_audio / audio_filename
+        src_audio_kano = kano_jodakshar_audio / f"jodakshar_{jid}_letter.mp3"
+        src_audio_res = res_dir / "jodakshar" / "audio" / audio_filename
+        if not dest_audio.exists():
+            if src_audio_kano.exists():
+                dest_audio.write_bytes(src_audio_kano.read_bytes())
+            elif src_audio_res.exists():
+                dest_audio.write_bytes(src_audio_res.read_bytes())
+        rel_audio = f"assets/audio/jodakshar/{audio_filename}" if dest_audio.exists() else ""
+
+        normalize_ref_svg(src_ref, dest_ref)
+        bold_tasks.append((dest_ref, font_path, char_str, dest_bold))
+
+        catalog.append({
+            "id": f"jodakshar_{jid}",
+            "char": char_str,
+            "en": j_item.get("romanization", ""),
+            "components": j_item.get("components", []),
+            "pattern": j_item.get("pattern", ""),
+            "level": j_item.get("level", ""),
+            "num": jid,
+            "category": "jodakshar",
+            "ref_svg": rel_ref,
+            "bold_svg": rel_bold,
+            "audio": rel_audio,
+            "stroke_count": count_strokes_in_svg(dest_ref)
+        })
+
     print(f"📊 Catalog assembled with {len(catalog)} characters:")
     print(f"   - Kakko: {len([c for c in catalog if c['category'] == 'kakko'])}")
     print(f"   - Barakhadi: {len([c for c in catalog if c['category'] == 'barakhadi'])}")
     print(f"   - Numbers: {len([c for c in catalog if c['category'] == 'numbers'])}")
+    print(f"   - Jodakshar: {len([c for c in catalog if c['category'] == 'jodakshar'])}")
 
     # Check which bold SVGs already exist to avoid redundant regeneration
     tasks_to_run = []

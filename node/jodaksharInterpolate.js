@@ -299,7 +299,11 @@ const syncJodaksharFromKano = (rootDir, kanoJodaksharSvgsDir) => {
   }
   for (const file of fs.readdirSync(kanoJodaksharSvgsDir)) {
     if (file.endsWith(".svg") || file.endsWith(".json")) {
-      fs.copyFileSync(path.join(kanoJodaksharSvgsDir, file), path.join(interpolateDir, file));
+      const src = path.join(kanoJodaksharSvgsDir, file);
+      const dest = path.join(interpolateDir, file);
+      if (!fs.existsSync(dest) || fs.statSync(src).mtimeMs > fs.statSync(dest).mtimeMs) {
+        fs.copyFileSync(src, dest);
+      }
     }
   }
 };

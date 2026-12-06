@@ -2,467 +2,435 @@
   {
     "id": 1,
     "cluster": "ક્ર",
-    "source": "shaped-medial-skeleton",
-    "strokes": 4,
-    "insideRatio": 1.0,
-    "totalLength": 172.01
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "f2d0b30f8daa6ac4cc147b09c3e23b063dffc75a4453ba38856be7046f5f8087"
   },
   {
     "id": 2,
     "cluster": "પ્ર",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 150.553
+    "sha256": "67781e7b44ad59acc2b4bc16075e7274fc0b77dbd0f80d0b340877c09f60e473"
   },
   {
     "id": 3,
     "cluster": "ત્ર",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 139.158
+    "sha256": "46ff6ef98f8394a260be182e70060eb63363576fae6f106c04ecc70964d7faf2"
   },
   {
     "id": 4,
     "cluster": "સ્વ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 274.173
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "e6e7a7303997f5e3658da9acbf3a6d82bfc2c09cf1030285ada35989a05c1fbc"
   },
   {
     "id": 5,
     "cluster": "સ્ક",
-    "source": "shaped-medial-skeleton",
-    "strokes": 6,
-    "insideRatio": 1.0,
-    "totalLength": 282.949
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "bd5a4d8284c5cb1777f2a66c28af9ef112798e7f257cbea638e0f74b636c95bb"
   },
   {
     "id": 6,
     "cluster": "ક્ષ",
-    "source": "existing-manual"
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 2,
+    "sha256": "3155e24f0171e93bf36756885b239371cf754ae33c5fff5daecedae79bf6caec"
   },
   {
     "id": 7,
     "cluster": "જ્ઞ",
-    "source": "existing-manual"
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 2,
+    "sha256": "d3c7df12d1f0eaf7555067470e25c96382e5598011ba124e2fb8f72419e78a61"
   },
   {
     "id": 8,
     "cluster": "ક્ક",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 298.707
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "82254b400d5a7558f658876b12f4d556d49dff8b13031227e4950119a88df3ef"
   },
   {
     "id": 9,
     "cluster": "ચ્ચ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 273.027
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "d648ac9d7560e79d33307f247652758ea639490b666c4585516c544b58dc07fb"
   },
   {
     "id": 10,
     "cluster": "ત્ત",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 155.673
+    "sha256": "2a9f4916657de36669bf70f4d46abc1b87e336d7f77a4ba7ec21ec9650c486bf"
   },
   {
     "id": 11,
     "cluster": "દ્દ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 128.667
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 2,
+    "sha256": "5c148abfb789f262d4e378b6501ffda56d6bf08ad3582fcea631f60843f5cb1e"
   },
   {
     "id": 12,
     "cluster": "ન્ન",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 131.513
+    "sha256": "cdaaa80e1a04cb5352f69096283ffa35fde0d83373e57df46db3d19f38c313a5"
   },
   {
     "id": 13,
     "cluster": "પ્પ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 200.603
+    "sha256": "d7816946c8a6860e1d4f84933e698e1d2c5449bbfe222001e9d19ac361f68b03"
   },
   {
     "id": 14,
     "cluster": "ટ્ટ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 2,
-    "insideRatio": 1.0,
-    "totalLength": 171.972
+    "sha256": "15c3cf86f104a987c6368572ad909a4930aca9c6871a397b32f25495ac0a35ce"
   },
   {
     "id": 15,
     "cluster": "ત્ય",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 206.86
+    "sha256": "108968a63ea5dbf22b8730a37520afb56da9d4b3eeeca91e979e402a5edd7ac4"
   },
   {
     "id": 16,
     "cluster": "ન્ય",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 165.113
+    "sha256": "c6f6de020fab920aa37a431cf2500bd54ec25f28d191332c3739f49577cbfed6"
   },
   {
     "id": 17,
     "cluster": "દ્ય",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 187.067
+    "sha256": "46d81137973a0facc2e2707f27f28ab4d651c07b52c79761b8d7cb6c600d95c2"
   },
   {
     "id": 18,
     "cluster": "દ્વ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 2,
-    "insideRatio": 1.0,
-    "totalLength": 180.105
+    "sha256": "e7ae2c5e5ff2ea0fc2ef877605c16f5a117e698903061e274105fe14b45bf155"
   },
   {
     "id": 19,
     "cluster": "સ્થ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 301.391
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "bbd5360f87e3bb9053199d1f7ae776b6afd0c316a2e37567860161111abb42a4"
   },
   {
     "id": 20,
     "cluster": "શ્ર",
-    "source": "shaped-medial-skeleton",
-    "strokes": 4,
-    "insideRatio": 1.0,
-    "totalLength": 210.366
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "06fcfe7a0e3536aad82f9e14c24848b49dc00795a6d42fe8495ac9b14ccaf3bf"
   },
   {
     "id": 21,
     "cluster": "દ્ર",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 2,
-    "insideRatio": 1.0,
-    "totalLength": 123.456
+    "sha256": "85e2f6727db6709468c9a0f9669b89f5466f36bb0a6652f73dcc1f1c5220bdfe"
   },
   {
     "id": 22,
     "cluster": "ગ્ર",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 177.38
+    "sha256": "f0cf75effb36f67357361fba4ba16d2d5ece506e2380c59019a8fc506d2e9a94"
   },
   {
     "id": 23,
     "cluster": "ષ્ટ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 216.98
+    "sha256": "64d09450a66c8007a036cfdea3f50d79a428b5d446e59bce726f5eca23925b50"
   },
   {
     "id": 24,
     "cluster": "ષ્ઠ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 247.392
+    "sha256": "e6df621473f1fa7aa91756cea14ab7bf7c32a62131c711efe75e5ce7981266ce"
   },
   {
     "id": 25,
     "cluster": "ચ્છ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 333.076
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "68e5de90e439dc9a0fc0b98c1c85b72876d7765d1d6472397b00bcf1a6ed9b4d"
   },
   {
     "id": 26,
     "cluster": "લ્લ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 274.467
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 5,
+    "sha256": "9c0145b4b66022592127426483ff4ea110ad0f23f9acae436591f5c637124b99"
   },
   {
     "id": 27,
     "cluster": "ત્સ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 254.111
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "5dfe3f986ce1db167cc42133d17bec3234b2389c9ddbddca2942f8310d55a376"
   },
   {
     "id": 28,
     "cluster": "દ્ભુ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 263.34
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "39c32f34d90539ae40487424c2b30db309b9a9f7103071520d4dff4e6207a4e0"
   },
   {
     "id": 29,
     "cluster": "ન્મ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 4,
-    "insideRatio": 1.0,
-    "totalLength": 152.496
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "b2fea9ac310031b474b77efc0e7b7fff0a7656b57a5eab7f11043fd9b00165b1"
   },
   {
     "id": 30,
     "cluster": "જ્જ્વ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 7,
-    "insideRatio": 1.0,
-    "totalLength": 633.686
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "ed1ba490948fdb3d2c7c4e3a1551bf2f9107ed4122aa4a6e986c9f0656492914"
   },
   {
     "id": 31,
     "cluster": "સ્ફ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 7,
-    "insideRatio": 1.0,
-    "totalLength": 310.825
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "24a8cd35b4404891ea69cebb42147a7ee1eb60a84891a7fe43339c70a5b2373f"
   },
   {
     "id": 32,
     "cluster": "ક્ષ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 308.159
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "2d4e244b939e96e3fde1148539e6de38888b7e0e6a5c3e329e7977c0e840401a"
   },
   {
     "id": 33,
     "cluster": "ર્થ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 212.241
+    "sha256": "e2d91c92b6dddd1346508ff17cc586b1b9ecea1deaf46f6aea0b5f129c3b5bc1"
   },
   {
     "id": 34,
     "cluster": "ર્મ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 4,
-    "insideRatio": 1.0,
-    "totalLength": 173.521
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "8e287e28735f6b67b29e09f0380a86f3cc312571a3fa4afa7d4abe2820274adb"
   },
   {
     "id": 35,
     "cluster": "સ્ત",
-    "source": "shaped-medial-skeleton",
-    "strokes": 6,
-    "insideRatio": 1.0,
-    "totalLength": 272.002
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "e747f10b7f31d08afa8b9d1971c67c1818d49eeb0ad1a237e8917e59875bc6e4"
   },
   {
     "id": 36,
     "cluster": "સ્પ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 5,
-    "insideRatio": 1.0,
-    "totalLength": 258.788
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "3bff04a223ad45ec5e3ab0db8bc824417fca19c2d6f3f491450f2f7669f8e5cb"
   },
   {
     "id": 37,
     "cluster": "ગ્ન",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 167.686
+    "sha256": "b9f6171a717ff6b1f8997a96b0045674654fdefb0e238e1b878599aa096fc2ce"
   },
   {
     "id": 38,
     "cluster": "ક્ત",
-    "source": "shaped-medial-skeleton",
-    "strokes": 6,
-    "insideRatio": 1.0,
-    "totalLength": 307.316
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "f9b54171306ba2a2f563182538e675c0f08926260e9d01044bc474dc04689fad"
   },
   {
     "id": 39,
     "cluster": "દ્ધ",
-    "source": "shaped-medial-skeleton",
+    "source": "reviewed-jodakshar-svg",
     "strokes": 3,
-    "insideRatio": 1.0,
-    "totalLength": 210.007
+    "sha256": "db7196816f5805cbcde0f3fd386e10ed8258df2dced8a5f141c6db56bf1a4b92"
   },
   {
     "id": 40,
     "cluster": "શ્વ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 4,
-    "insideRatio": 1.0,
-    "totalLength": 235.611
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "6c1e6820356f6baa965286484d545cbae2f85a083cf7431596f2115ae92c6f2e"
   },
   {
     "id": 41,
     "cluster": "સ્સ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 321.553
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 5,
+    "sha256": "b5a467f932087b97069dc1a482edf416a9c3648c9101dbcbc6447f272479b204"
   },
   {
     "id": 42,
     "cluster": "જ્જ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 484.574
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 2,
+    "sha256": "f842d637196f240aa383da6271651badf60eb5a68bdefa3b4948496e957ad964"
   },
   {
     "id": 43,
     "cluster": "વ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 227.866
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "04a1a6e82b3ecb79c8fa9ca6500a807a03fe30059198ccccd278ba98f7e5e229"
   },
   {
     "id": 44,
     "cluster": "ધ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 232.899
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "e384eabae9549b8c9abe8533ed331c8291a2f30189a1be1ab7d0708de701a490"
   },
   {
     "id": 45,
     "cluster": "શ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 273.436
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "8391cf3b37e97cc3f69dbf9b5308334667d20f55f64a80d5dacab983f0e2e559"
   },
   {
     "id": 46,
     "cluster": "ખ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 240.455
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "f1fc6317d1de0bcff6d730d7b5804b1c749eed3e407b48e9579a873ac597d689"
   },
   {
     "id": 47,
     "cluster": "ગ્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 230.283
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "033b557a587fb36033d1a02d3b52bd3c20a87fc747e337fe5171f79dbf343e97"
   },
   {
     "id": 48,
     "cluster": "ક્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 302.508
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "24ef469b190939f94a7f38daa2e41acc06197174ba5bc8a3eec3ad93497c8d4f"
   },
   {
     "id": 49,
     "cluster": "ષ્ણ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 345.0
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 5,
+    "sha256": "46e826659cb11510df495d34455002157d34a577b55a1cb5f5ea50dabb044c30"
   },
   {
     "id": 50,
     "cluster": "ષ્પ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 249.973
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "0131fdf14cde9fe3a192ba3da507f0f77293a48b0e135041fa1d345a72d8aff4"
   },
   {
     "id": 51,
     "cluster": "શ્ચ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 259.89
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "b3218455da592bd9d62ffa3383db48573b38e39318f9d267f02ce59da978d4f4"
   },
   {
     "id": 52,
     "cluster": "ધ્વ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 246.505
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "e463028fda7538fe6f6418dfbeab58124e808387a9954992ec87e86214e4fee4"
   },
   {
     "id": 53,
     "cluster": "બ્દ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 213.105
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "732a9145d22fac147635138e09ad494236a61704f53dd622da11638c293273bf"
   },
   {
     "id": 54,
     "cluster": "ઠ્ઠ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 225.477
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 2,
+    "sha256": "c59f8106247d1bec2e76901c67ab9a9d9037b94f82f84f9c697cf7a60124e9dd"
   },
   {
     "id": 55,
     "cluster": "ર્ય",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 186.186
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "7787a4dea1cd28927b3374c367724d64cef2e44ae95b9a6bd5470aa58c748df9"
   },
   {
     "id": 56,
     "cluster": "ર્ણ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 266.26
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "8aeb754eac77427709a51fd74937ace642e7967ed0188ac081d410d757d20dba"
   },
   {
     "id": 57,
     "cluster": "ર્ષ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 209.106
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "26ceeeaa43edcabfa6e6627e4bbbb1ab13c30e3fd51a1f68e59c426f78138e34"
   },
   {
     "id": 58,
     "cluster": "ત્વ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 216.882
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "a9c50a4c4fa60de4fe7dcf0bff81e17a3fd4c560775f1a49b7921371c4c2ca16"
   },
   {
     "id": 59,
     "cluster": "સ્મ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 261.684
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 4,
+    "sha256": "6cb80e1e921733ee6ac4f52c05da8162fc59f3839bf2e42ae9d1637f4be32875"
   },
   {
     "id": 60,
     "cluster": "મ્મ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 214.155
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "671cd38c24b4a07ccad0f0381f2a0bcfa6c586064de6f533db39752438f5ae6f"
   },
   {
     "id": 61,
     "cluster": "ભ્ર",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 224.078
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "727d23849414770d654a0a387e16cc32e47686dfc704f2aa4e251482722e1135"
   },
   {
     "id": 62,
     "cluster": "હ્મ",
-    "source": "shaped-medial-skeleton",
-    "strokes": 1,
-    "totalLength": 224.151
+    "source": "reviewed-jodakshar-svg",
+    "strokes": 3,
+    "sha256": "9976f731cf5036843ccd345eefa5b9d4bb439037e29ddbc31918735a343484a5"
   }
 ]

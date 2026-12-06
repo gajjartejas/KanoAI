@@ -8458,5 +8458,1059 @@
     "bold_svg": "assets/svgs/bold/numbers/100.svg",
     "audio": "assets/audio/numbers/100.mp3",
     "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_1",
+    "char": "ક્ર",
+    "en": "kra",
+    "components": [
+      "ક્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "beginner",
+    "num": 1,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/1_kra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/1_kra.svg",
+    "audio": "assets/audio/jodakshar/1_kra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_2",
+    "char": "પ્ર",
+    "en": "pra",
+    "components": [
+      "પ્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "beginner",
+    "num": 2,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/2_pra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/2_pra.svg",
+    "audio": "assets/audio/jodakshar/2_pra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_3",
+    "char": "ત્ર",
+    "en": "tra",
+    "components": [
+      "ત્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "beginner",
+    "num": 3,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/3_tra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/3_tra.svg",
+    "audio": "assets/audio/jodakshar/3_tra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_4",
+    "char": "સ્વ",
+    "en": "sva",
+    "components": [
+      "સ્",
+      "વ"
+    ],
+    "pattern": "common",
+    "level": "beginner",
+    "num": 4,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/4_sva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/4_sva.svg",
+    "audio": "assets/audio/jodakshar/4_sva.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_5",
+    "char": "સ્ક",
+    "en": "ska",
+    "components": [
+      "સ્",
+      "ક"
+    ],
+    "pattern": "common",
+    "level": "beginner",
+    "num": 5,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/5_ska.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/5_ska.svg",
+    "audio": "assets/audio/jodakshar/5_ska.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_6",
+    "char": "ક્ષ",
+    "en": "ksha",
+    "components": [
+      "ક્",
+      "ષ"
+    ],
+    "pattern": "ligature",
+    "level": "beginner",
+    "num": 6,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/6_ksha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/6_ksha.svg",
+    "audio": "assets/audio/jodakshar/6_ksha.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_7",
+    "char": "જ્ઞ",
+    "en": "gnya",
+    "components": [
+      "જ્",
+      "ઞ"
+    ],
+    "pattern": "ligature",
+    "level": "beginner",
+    "num": 7,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/7_gnya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/7_gnya.svg",
+    "audio": "assets/audio/jodakshar/7_gnya.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_8",
+    "char": "ક્ક",
+    "en": "kka",
+    "components": [
+      "ક્",
+      "ક"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 8,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/8_kka.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/8_kka.svg",
+    "audio": "assets/audio/jodakshar/8_kka.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_9",
+    "char": "ચ્ચ",
+    "en": "chcha",
+    "components": [
+      "ચ્",
+      "ચ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 9,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/9_chcha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/9_chcha.svg",
+    "audio": "assets/audio/jodakshar/9_chcha.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_10",
+    "char": "ત્ત",
+    "en": "tta",
+    "components": [
+      "ત્",
+      "ત"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 10,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/10_tta.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/10_tta.svg",
+    "audio": "assets/audio/jodakshar/10_tta.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_11",
+    "char": "દ્દ",
+    "en": "dda",
+    "components": [
+      "દ્",
+      "દ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 11,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/11_dda.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/11_dda.svg",
+    "audio": "assets/audio/jodakshar/11_dda.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_12",
+    "char": "ન્ન",
+    "en": "nna",
+    "components": [
+      "ન્",
+      "ન"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 12,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/12_nna.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/12_nna.svg",
+    "audio": "assets/audio/jodakshar/12_nna.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_13",
+    "char": "પ્પ",
+    "en": "ppa",
+    "components": [
+      "પ્",
+      "પ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 13,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/13_ppa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/13_ppa.svg",
+    "audio": "assets/audio/jodakshar/13_ppa.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_14",
+    "char": "ટ્ટ",
+    "en": "tta",
+    "components": [
+      "ટ્",
+      "ટ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 14,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/14_tta.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/14_tta.svg",
+    "audio": "assets/audio/jodakshar/14_tta.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_15",
+    "char": "ત્ય",
+    "en": "tya",
+    "components": [
+      "ત્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 15,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/15_tya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/15_tya.svg",
+    "audio": "assets/audio/jodakshar/15_tya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_16",
+    "char": "ન્ય",
+    "en": "nya",
+    "components": [
+      "ન્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 16,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/16_nya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/16_nya.svg",
+    "audio": "assets/audio/jodakshar/16_nya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_17",
+    "char": "દ્ય",
+    "en": "dya",
+    "components": [
+      "દ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 17,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/17_dya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/17_dya.svg",
+    "audio": "assets/audio/jodakshar/17_dya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_18",
+    "char": "દ્વ",
+    "en": "dva",
+    "components": [
+      "દ્",
+      "વ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 18,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/18_dva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/18_dva.svg",
+    "audio": "assets/audio/jodakshar/18_dva.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_19",
+    "char": "સ્થ",
+    "en": "stha",
+    "components": [
+      "સ્",
+      "થ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 19,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/19_stha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/19_stha.svg",
+    "audio": "assets/audio/jodakshar/19_stha.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_20",
+    "char": "શ્ર",
+    "en": "shra",
+    "components": [
+      "શ્",
+      "ર"
+    ],
+    "pattern": "ligature",
+    "level": "intermediate",
+    "num": 20,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/20_shra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/20_shra.svg",
+    "audio": "assets/audio/jodakshar/20_shra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_21",
+    "char": "દ્ર",
+    "en": "dra",
+    "components": [
+      "દ્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "intermediate",
+    "num": 21,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/21_dra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/21_dra.svg",
+    "audio": "assets/audio/jodakshar/21_dra.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_22",
+    "char": "ગ્ર",
+    "en": "gra",
+    "components": [
+      "ગ્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "intermediate",
+    "num": 22,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/22_gra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/22_gra.svg",
+    "audio": "assets/audio/jodakshar/22_gra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_23",
+    "char": "ષ્ટ",
+    "en": "shta",
+    "components": [
+      "ષ્",
+      "ટ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 23,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/23_shta.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/23_shta.svg",
+    "audio": "assets/audio/jodakshar/23_shta.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_24",
+    "char": "ષ્ઠ",
+    "en": "shtha",
+    "components": [
+      "ષ્",
+      "ઠ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 24,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/24_shtha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/24_shtha.svg",
+    "audio": "assets/audio/jodakshar/24_shtha.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_25",
+    "char": "ચ્છ",
+    "en": "chchha",
+    "components": [
+      "ચ્",
+      "છ"
+    ],
+    "pattern": "common",
+    "level": "beginner",
+    "num": 25,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/25_chchha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/25_chchha.svg",
+    "audio": "assets/audio/jodakshar/25_chchha.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_26",
+    "char": "લ્લ",
+    "en": "lla",
+    "components": [
+      "લ્",
+      "લ"
+    ],
+    "pattern": "double",
+    "level": "beginner",
+    "num": 26,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/26_lla.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/26_lla.svg",
+    "audio": "assets/audio/jodakshar/26_lla.mp3",
+    "stroke_count": 5
+  },
+  {
+    "id": "jodakshar_27",
+    "char": "ત્સ",
+    "en": "tsa",
+    "components": [
+      "ત્",
+      "સ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 27,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/27_tsa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/27_tsa.svg",
+    "audio": "assets/audio/jodakshar/27_tsa.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_28",
+    "char": "દ્ભુ",
+    "en": "dbhu",
+    "components": [
+      "દ્",
+      "ભુ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 28,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/28_dbhu.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/28_dbhu.svg",
+    "audio": "assets/audio/jodakshar/28_dbhu.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_29",
+    "char": "ન્મ",
+    "en": "nma",
+    "components": [
+      "ન્",
+      "મ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 29,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/29_nma.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/29_nma.svg",
+    "audio": "assets/audio/jodakshar/29_nma.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_30",
+    "char": "જ્જ્વ",
+    "en": "jjva",
+    "components": [
+      "જ્",
+      "જ્વ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 30,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/30_jjva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/30_jjva.svg",
+    "audio": "assets/audio/jodakshar/30_jjva.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_31",
+    "char": "સ્ફ",
+    "en": "spha",
+    "components": [
+      "સ્",
+      "ફ"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 31,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/31_spha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/31_spha.svg",
+    "audio": "assets/audio/jodakshar/31_spha.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_32",
+    "char": "ક્ષ્ય",
+    "en": "kshya",
+    "components": [
+      "ક્ષ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "advanced",
+    "num": 32,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/32_kshya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/32_kshya.svg",
+    "audio": "assets/audio/jodakshar/32_kshya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_33",
+    "char": "ર્થ",
+    "en": "rtha",
+    "components": [
+      "ર્",
+      "થ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 33,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/33_rtha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/33_rtha.svg",
+    "audio": "assets/audio/jodakshar/33_rtha.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_34",
+    "char": "ર્મ",
+    "en": "rma",
+    "components": [
+      "ર્",
+      "મ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 34,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/34_rma.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/34_rma.svg",
+    "audio": "assets/audio/jodakshar/34_rma.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_35",
+    "char": "સ્ત",
+    "en": "sta",
+    "components": [
+      "સ્",
+      "ત"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 35,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/35_sta.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/35_sta.svg",
+    "audio": "assets/audio/jodakshar/35_sta.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_36",
+    "char": "સ્પ",
+    "en": "spa",
+    "components": [
+      "સ્",
+      "પ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 36,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/36_spa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/36_spa.svg",
+    "audio": "assets/audio/jodakshar/36_spa.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_37",
+    "char": "ગ્ન",
+    "en": "gna",
+    "components": [
+      "ગ્",
+      "ન"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 37,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/37_gna.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/37_gna.svg",
+    "audio": "assets/audio/jodakshar/37_gna.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_38",
+    "char": "ક્ત",
+    "en": "kta",
+    "components": [
+      "ક્",
+      "ત"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 38,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/38_kta.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/38_kta.svg",
+    "audio": "assets/audio/jodakshar/38_kta.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_39",
+    "char": "દ્ધ",
+    "en": "ddha",
+    "components": [
+      "દ્",
+      "ધ"
+    ],
+    "pattern": "ligature",
+    "level": "intermediate",
+    "num": 39,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/39_ddha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/39_ddha.svg",
+    "audio": "assets/audio/jodakshar/39_ddha.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_40",
+    "char": "શ્વ",
+    "en": "shva",
+    "components": [
+      "શ્",
+      "વ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 40,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/40_shva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/40_shva.svg",
+    "audio": "assets/audio/jodakshar/40_shva.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_41",
+    "char": "સ્સ",
+    "en": "ssa",
+    "components": [
+      "સ્",
+      "સ"
+    ],
+    "pattern": "double",
+    "level": "beginner",
+    "num": 41,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/41_ssa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/41_ssa.svg",
+    "audio": "assets/audio/jodakshar/41_ssa.mp3",
+    "stroke_count": 5
+  },
+  {
+    "id": "jodakshar_42",
+    "char": "જ્જ",
+    "en": "jja",
+    "components": [
+      "જ્",
+      "જ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 42,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/42_jja.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/42_jja.svg",
+    "audio": "assets/audio/jodakshar/42_jja.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_43",
+    "char": "વ્ય",
+    "en": "vya",
+    "components": [
+      "વ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 43,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/43_vya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/43_vya.svg",
+    "audio": "assets/audio/jodakshar/43_vya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_44",
+    "char": "ધ્ય",
+    "en": "dhya",
+    "components": [
+      "ધ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 44,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/44_dhya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/44_dhya.svg",
+    "audio": "assets/audio/jodakshar/44_dhya.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_45",
+    "char": "શ્ય",
+    "en": "shya",
+    "components": [
+      "શ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 45,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/45_shya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/45_shya.svg",
+    "audio": "assets/audio/jodakshar/45_shya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_46",
+    "char": "ખ્ય",
+    "en": "khya",
+    "components": [
+      "ખ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 46,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/46_khya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/46_khya.svg",
+    "audio": "assets/audio/jodakshar/46_khya.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_47",
+    "char": "ગ્ય",
+    "en": "gya",
+    "components": [
+      "ગ્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 47,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/47_gya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/47_gya.svg",
+    "audio": "assets/audio/jodakshar/47_gya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_48",
+    "char": "ક્ય",
+    "en": "kya",
+    "components": [
+      "ક્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 48,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/48_kya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/48_kya.svg",
+    "audio": "assets/audio/jodakshar/48_kya.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_49",
+    "char": "ષ્ણ",
+    "en": "shna",
+    "components": [
+      "ષ્",
+      "ણ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 49,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/49_shna.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/49_shna.svg",
+    "audio": "assets/audio/jodakshar/49_shna.mp3",
+    "stroke_count": 5
+  },
+  {
+    "id": "jodakshar_50",
+    "char": "ષ્પ",
+    "en": "shpa",
+    "components": [
+      "ષ્",
+      "પ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 50,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/50_shpa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/50_shpa.svg",
+    "audio": "assets/audio/jodakshar/50_shpa.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_51",
+    "char": "શ્ચ",
+    "en": "shcha",
+    "components": [
+      "શ્",
+      "ચ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 51,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/51_shcha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/51_shcha.svg",
+    "audio": "assets/audio/jodakshar/51_shcha.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_52",
+    "char": "ધ્વ",
+    "en": "dhva",
+    "components": [
+      "ધ્",
+      "વ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 52,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/52_dhva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/52_dhva.svg",
+    "audio": "assets/audio/jodakshar/52_dhva.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_53",
+    "char": "બ્દ",
+    "en": "bda",
+    "components": [
+      "બ્",
+      "દ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 53,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/53_bda.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/53_bda.svg",
+    "audio": "assets/audio/jodakshar/53_bda.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_54",
+    "char": "ઠ્ઠ",
+    "en": "ththa",
+    "components": [
+      "ઠ્",
+      "ઠ"
+    ],
+    "pattern": "double",
+    "level": "intermediate",
+    "num": 54,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/54_ththa.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/54_ththa.svg",
+    "audio": "assets/audio/jodakshar/54_ththa.mp3",
+    "stroke_count": 2
+  },
+  {
+    "id": "jodakshar_55",
+    "char": "ર્ય",
+    "en": "rya",
+    "components": [
+      "ર્",
+      "ય"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 55,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/55_rya.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/55_rya.svg",
+    "audio": "assets/audio/jodakshar/55_rya.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_56",
+    "char": "ર્ણ",
+    "en": "rna",
+    "components": [
+      "ર્",
+      "ણ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 56,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/56_rna.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/56_rna.svg",
+    "audio": "assets/audio/jodakshar/56_rna.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_57",
+    "char": "ર્ષ",
+    "en": "rsha",
+    "components": [
+      "ર્",
+      "ષ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 57,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/57_rsha.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/57_rsha.svg",
+    "audio": "assets/audio/jodakshar/57_rsha.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_58",
+    "char": "ત્વ",
+    "en": "tva",
+    "components": [
+      "ત્",
+      "વ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 58,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/58_tva.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/58_tva.svg",
+    "audio": "assets/audio/jodakshar/58_tva.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_59",
+    "char": "સ્મ",
+    "en": "sma",
+    "components": [
+      "સ્",
+      "મ"
+    ],
+    "pattern": "common",
+    "level": "intermediate",
+    "num": 59,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/59_sma.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/59_sma.svg",
+    "audio": "assets/audio/jodakshar/59_sma.mp3",
+    "stroke_count": 4
+  },
+  {
+    "id": "jodakshar_60",
+    "char": "મ્મ",
+    "en": "mma",
+    "components": [
+      "મ્",
+      "મ"
+    ],
+    "pattern": "double",
+    "level": "beginner",
+    "num": 60,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/60_mma.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/60_mma.svg",
+    "audio": "assets/audio/jodakshar/60_mma.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_61",
+    "char": "ભ્ર",
+    "en": "bhra",
+    "components": [
+      "ભ્",
+      "ર"
+    ],
+    "pattern": "r-blend",
+    "level": "intermediate",
+    "num": 61,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/61_bhra.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/61_bhra.svg",
+    "audio": "assets/audio/jodakshar/61_bhra.mp3",
+    "stroke_count": 3
+  },
+  {
+    "id": "jodakshar_62",
+    "char": "હ્મ",
+    "en": "hma",
+    "components": [
+      "હ્",
+      "મ"
+    ],
+    "pattern": "ligature",
+    "level": "advanced",
+    "num": 62,
+    "category": "jodakshar",
+    "ref_svg": "assets/svgs/ref/jodakshar/62_hma.svg",
+    "bold_svg": "assets/svgs/bold/jodakshar/62_hma.svg",
+    "audio": "assets/audio/jodakshar/62_hma.mp3",
+    "stroke_count": 3
   }
 ]

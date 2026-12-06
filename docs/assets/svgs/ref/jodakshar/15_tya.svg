@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   id="svg4"
+   version="1.1"
+   width="86.4"
+   height="60.3"
+   viewBox="0 0 86.4 60.3"
+   sodipodi:docname="15_tya.svg"
+   inkscape:version="1.4.4 (dcaf3e7d, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="9.8842591"
+     inkscape:cx="43.250586"
+     inkscape:cy="30.148947"
+     inkscape:window-width="1729"
+     inkscape:window-height="955"
+     inkscape:window-x="0"
+     inkscape:window-y="31"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="g0" />
+  <g
+     id="g0"
+     inkscape:label="g0">
+    <path
+       d="M 20.5,55.3 17,59.1 Q 12.3,55.3 8.4,51.45 4.5,47.6 2.25,43.35 0,39.1 0,34.1 v 0 Q 0,30.5 1.2,27.65 2.4,24.8 4.7,22.9 v 0 Q 7.5,20.4 11.9,19.2 16.3,18 24.2,18 v 0 h 10.9 v 5 H 23.7 q -6.6,0 -9.7,0.8 -3.1,0.8 -5.2,2.5 v 0 q -3.4,2.8 -3.4,7.8 v 0 q 0,6 4.25,10.95 Q 13.9,50 20.5,55.3 Z"
+       id="g0p0"  inkscape:label="g0p0"/>
+    <path
+       id="g0s0"
+       inkscape:label="g0s0"
+       d="M 18.7753,57.1591 C 13.8464,52.9458 8.5432,48.8691 5.1723,43.2169 C 2.3378,38.3813 1.6165,31.8973 4.6192,26.9715 C 7.491,22.6439 12.9127,21.0376 17.8483,20.7364 C 23.5898,20.2961 29.3544,20.5778 35.1062,20.5006"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  </g>
+  <g
+     id="g1" inkscape:label="g1">
+    <path
+       d="m 55.5,42.9 v 0 q -14.6,0 -21.1,-15.5 v 0 q 6.2,-1.8 9.75,-4.8 3.55,-3 3.55,-8.1 v 0 q 0,-4.4 -2.8,-7 -2.8,-2.6 -7.5,-2.6 v 0 q -1.7,0 -2.85,0.2 -1.15,0.2 -2.35,0.4 v 0 L 30.9,0.8 Q 32.2,0.5 33.8,0.25 35.4,0 37.7,0 v 0 q 6.9,0 11.15,3.9 4.25,3.9 4.25,10.6 v 0 q 0,5.5 -3.05,9.25 Q 47,27.5 41.5,30 v 0 q 2,3.6 5.4,5.8 3.4,2.2 8.5,2.2 v 0 q 4.9,0 9,-1.9 4.1,-1.9 7.1,-5 v 0 V 0 l 5.3,0.7 v 45.5 q 0,3.3 0.5,4.9 0.5,1.6 1.8,2.6 v 0 q 1.2,1.1 3.05,1.35 1.85,0.25 4.25,0.25 v 0 l -0.5,5 h -1 q -6.6,0 -9.9,-3 v 0 Q 73.2,55.7 72.35,53.2 71.5,50.7 71.5,46.5 v 0 -9.1 q -3.1,2.6 -7.1,4.05 -4,1.45 -8.9,1.45 z"
+       id="g1p0"
+       inkscape:label="g1p0" />
+    <path
+       id="g1s0"
+       inkscape:label="g1s0"
+       d="M 31.0034,3.2478 C 35.7876,2.2333 41.2866,1.6977 45.5573,4.6109 C 49.2932,6.9479 50.8509,11.5937 50.4211,15.8337 C 50.1731,20.1178 47.4012,23.8603 43.7775,25.9815 C 42.8295,26.7609 41.392,27.5403 40.1369,27.96 C 39.6329,28.1286 37.3799,28.3932 37.4667,28.5488 C 37.6644,28.9034 38.1956,29.99 38.8075,31.0115 C 40.5044,34.4304 43.6564,36.8842 47.0471,38.6306 C 51.8373,40.9697 57.5365,40.8884 62.5757,39.4344 C 66.986,38.2086 70.4998,35.179 74.1641,32.584 C 74.2686,21.7229 74.1738,10.8613 74.163,0"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+    <path
+       id="g1s1"
+       inkscape:label="g1s1"
+       d="M 74.1658,32.5269 C 74.1684,37.6171 74.1751,42.7071 74.1905,47.7971 C 74.2838,50.5691 74.7604,53.6875 77.0728,55.518 C 79.2606,57.4305 82.2881,57.6145 85.0525,57.7317 C 85.491,57.7599 85.9295,57.7882 86.368,57.8164"
+       style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
+  </g>
+</svg>

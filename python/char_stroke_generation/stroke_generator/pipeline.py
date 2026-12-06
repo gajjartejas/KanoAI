@@ -257,6 +257,21 @@ def run_batch(
             if os.path.exists(ref_path):
                 tasks.append((ref_path, font_path, char_str, out_path))
 
+    # 3. Jodakshar
+    jodakshar_file = os.path.join(resources_dir, 'jodakshar', 'jodakshar.json')
+    if category in ('all', 'jodakshar') and os.path.exists(jodakshar_file):
+        with open(jodakshar_file, 'r', encoding='utf-8') as f:
+            jodakshar_raw = json.load(f)
+        jodakshar_items = jodakshar_raw.get('items', jodakshar_raw) if isinstance(jodakshar_raw, dict) else jodakshar_raw
+        for item in jodakshar_items:
+            jid = item['id']
+            roman = item.get('romanization', '').lower()
+            char_str = item['cluster']
+            ref_path = os.path.join(templates_dir, 'jodakshar', f'{jid}_{roman}.svg')
+            out_path = os.path.join(output_dir, 'jodakshar', f'{jid}_{roman}.svg')
+            if os.path.exists(ref_path):
+                tasks.append((ref_path, font_path, char_str, out_path))
+
     print(f"🚀 Starting batch generation for {len(tasks)} SVG files using {workers} workers...")
     start_time = time.time()
     success_count = 0
