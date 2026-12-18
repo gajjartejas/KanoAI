@@ -53,31 +53,31 @@ const ensureDir = (dir) => {
   return dir;
 };
 
-const generateBarakhadiSvg = () => {
+const generateBarakhadiSvg = async () => {
   for (let i = 0; i < barakhdi.length; i++) {
     const charConfig = barakhdi[i];
     const dir = ensureDir(
       path.join(RESOURCES_DIR, `barakhdi/svgs/${i}_${charConfig.en.toLocaleLowerCase()}`)
     );
     for (const char of charConfig.chars) {
-      const svg = textToSVG.getSVG(char.gu, options);
+      const svg = await shaper.getShapedSVG(char.gu, options);
       fs.writeFileSync(path.join(dir, `${char.id}_${toSlugName(char.en)}.svg`), svg);
     }
   }
 };
 
-const generateKakkoSvg = () => {
+const generateKakkoSvg = async () => {
   const dir = ensureDir(path.join(RESOURCES_DIR, "kakko/svgs"));
   for (const char of kakko) {
-    const svg = textToSVG.getSVG(char.gu, options);
+    const svg = await shaper.getShapedSVG(char.gu, options);
     fs.writeFileSync(path.join(dir, `${char.id}_${toSlugName(char.en)}.svg`), svg);
   }
 };
 
-const generateNumeralsSvg = () => {
+const generateNumeralsSvg = async () => {
   const dir = ensureDir(path.join(RESOURCES_DIR, "numerals/svgs"));
   for (const char of numerals) {
-    fs.writeFileSync(path.join(dir, `${char.en}.svg`), textToSVG.getSVG(char.gu, options));
+    fs.writeFileSync(path.join(dir, `${char.en}.svg`), await shaper.getShapedSVG(char.gu, options));
   }
 };
 
@@ -223,11 +223,11 @@ const generateAudio = async () => {
 };
 
 const generateResources = async () => {
-  generateBarakhadiSvg();
+  await generateBarakhadiSvg();
   generateBarakhdiCsv();
-  generateNumeralsSvg();
+  await generateNumeralsSvg();
 
-  generateKakkoSvg();
+  await generateKakkoSvg();
   generateKakkoCsv();
   generateNumeralsCsv();
 
