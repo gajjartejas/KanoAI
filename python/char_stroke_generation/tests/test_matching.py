@@ -17,10 +17,10 @@ from stroke_generator.font.matching import match_reference_to_target
 def _find_font_path() -> str:
     p = Path(__file__).resolve()
     for parent in p.parents:
-        font = parent / "fonts" / "Noto_Sans_Gujarati" / "NotoSansGujarati-Bold.ttf"
+        font = parent / "fonts" / "Noto_Serif_Gujarati" / "NotoSerifGujarati-Bold.ttf"
         if font.exists():
             return str(font)
-    return str(p.parent.parent.parent.parent / "fonts" / "Noto_Sans_Gujarati" / "NotoSansGujarati-Bold.ttf")
+    return str(p.parent.parent.parent.parent / "fonts" / "Noto_Serif_Gujarati" / "NotoSerifGujarati-Bold.ttf")
 
 FONT_PATH = _find_font_path()
 
@@ -53,20 +53,18 @@ class TestFontShapingAndMatching(unittest.TestCase):
             self.assertTrue(np.any(g.mask_32))
 
     def test_decompose_compound_glyphs(self):
-        if not os.path.exists(FONT_PATH):
-            self.skipTest(f"Font not found at {FONT_PATH}")
+        sans_font = Path(FONT_PATH).parent.parent / "Noto_Sans_Gujarati" / "NotoSansGujarati-Bold.ttf"
+        # The same character separates into different numbers of components in each font.
+        for font, component_count in ((sans_font, 3), (Path(FONT_PATH), 5)):
+            with self.subTest(font=font.name):
+                raw_glyphs = shape_text_with_harfbuzz(str(font), "કો")
+                self.assertEqual(len(raw_glyphs), 2)
 
-        # "કો" has 2 raw glyphs: kagujr and ovowelsigngujr (which contains kana + top loop)
-        raw_glyphs = shape_text_with_harfbuzz(FONT_PATH, "કો")
-        self.assertEqual(len(raw_glyphs), 2)
-
-        # Decompose expecting 3 groups
-        decomposed = decompose_target_glyphs(raw_glyphs, 3)
-        self.assertEqual(len(decomposed), 3)
-        # Verify all decomposed items have valid paths and bounding boxes
-        for g in decomposed:
-            self.assertGreater(len(g.local_path), 0)
-            self.assertEqual(g.mask_32.shape, (32, 32))
+                decomposed = decompose_target_glyphs(raw_glyphs, 3)
+                self.assertEqual(len(decomposed), component_count)
+                for glyph in decomposed:
+                    self.assertGreater(len(glyph.local_path), 0)
+                    self.assertEqual(glyph.mask_32.shape, (32, 32))
 
     def test_hungarian_bipartite_matching(self):
         # Create two distinct 32x32 masks
