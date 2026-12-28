@@ -63,6 +63,23 @@ npm test
 
 ---
 
+## ✍️ Noto Serif Stroke SVGs
+
+Kano's second stroke font is Noto Serif Gujarati Light. Its center strokes are **drawn by hand**, in the same order and direction as the Noto Sans SVGs in `Kano/assets/svgs`. No generator or snapping tool is involved.
+
+- `interpolate-svg/noto_serif/` holds one SVG for each of the 126 letter shapes, named after the font's glyph. Each has the outline (`gNp0`) and its center strokes (`gNs0`, `gNs1`, …). Edit these in Inkscape.
+- `serifSvgs.js` places those shapes into the 583 character SVGs in `Kano/assets/svgs/noto_serif/`. It never moves a stroke.
+
+```bash
+node node/serifSvgs.js outlines   # add outline-only files for letter shapes that have none
+node node/serifSvgs.js assemble   # write the character SVGs into ../Kano
+node node/serifSvgs.js check      # compare order, direction, centering and coverage with Noto Sans
+```
+
+`check` also writes `output/noto_serif/compare.html`, which shows every character beside its Noto Sans version. After `assemble`, run `node post-install.js` in Kano.
+
+---
+
 ## 🎙️ Audio Generation (Optional)
 
 `index.js` includes functions to fetch synthesized Gujarati speech (Wavenet) from Google Text-to-Speech:
