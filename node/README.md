@@ -63,20 +63,35 @@ npm test
 
 ---
 
-## ✍️ Noto Serif Stroke SVGs
+## ✍️ Stroke Font SVGs
 
-Kano's second stroke font is Noto Serif Gujarati Light. Its center strokes are **drawn by hand**, in the same order and direction as the Noto Sans SVGs in `Kano/assets/svgs`. No generator or snapping tool is involved.
+Kano shows its letters in five stroke fonts. Noto Sans lives in `Kano/assets/svgs` and is the reference. The center strokes of the other four are **drawn by hand**, in the same order and direction as the Noto Sans SVGs. No generator or snapping tool is involved.
 
-- `interpolate-svg/noto_serif/` holds one SVG for each of the 126 letter shapes, named after the font's glyph. Each has the outline (`gNp0`) and its center strokes (`gNs0`, `gNs1`, …). Edit these in Inkscape.
-- `serifSvgs.js` places those shapes into the 583 character SVGs in `Kano/assets/svgs/noto_serif/`. It never moves a stroke.
+| Font | Folder | Weight | Letter shapes |
+|---|---|---|---|
+| Noto Serif | `noto_serif` | Light | 126 |
+| Anek | `anek` | 280 | 140 |
+| Rasa | `rasa` | Light | 123 |
+| Mukta Vaani | `mukta_vaani` | ExtraLight | 162 |
+
+- `interpolate-svg/<folder>/` holds one SVG for each letter shape, named after the font's glyph. Each has the outline (`gNp0`) and its center strokes (`gNs0`, `gNs1`, …). Edit these in Inkscape.
+- `strokeFontSvgs.js` places those shapes into the 583 character SVGs in `Kano/assets/svgs/<folder>/`. It never moves a stroke.
 
 ```bash
-node node/serifSvgs.js outlines   # add outline-only files for letter shapes that have none
-node node/serifSvgs.js assemble   # write the character SVGs into ../Kano
-node node/serifSvgs.js check      # compare order, direction, centering and coverage with Noto Sans
+node node/strokeFontSvgs.js outlines anek   # add outline-only files for letter shapes that have none
+node node/strokeFontSvgs.js assemble anek   # write the character SVGs into ../Kano
+node node/strokeFontSvgs.js check anek      # compare order, direction, centering and coverage with Noto Sans
 ```
 
-`check` also writes `output/noto_serif/compare.html`, which shows every character beside its Noto Sans version. After `assemble`, run `node post-install.js` in Kano.
+Leave out the font to run a command for all four. `check` also writes `output/<folder>/compare.html`, which shows every character beside its Noto Sans version. After `assemble`, run `node post-install.js` in Kano.
+
+**Weight:** the app paints a letter with a 6-unit brush (100 units per em), so its stems must not be wider than that. Anek has no weight that fits: Light is a little too wide and ExtraLight much thinner than the other fonts. Its file is an instance of the variable font:
+
+```bash
+fonttools varLib.instancer "AnekGujarati-VariableFont_wdth,wght.ttf" wdth=100 wght=280 -o AnekGujarati-wght280.ttf
+```
+
+**Letters with their own form:** some fonts build a letter differently, such as દ્ભુ with a visible ્ in Rasa or ક્ષ with an open hook in Mukta Vaani. Their strokes follow the form of the font. They are listed as `ownForms` in `strokeFontSvgs.js`.
 
 ---
 

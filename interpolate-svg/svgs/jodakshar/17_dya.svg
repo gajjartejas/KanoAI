@@ -34,13 +34,13 @@
      inkscape:pageopacity="0.0"
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
-     inkscape:zoom="5.6568543"
-     inkscape:cx="48.083261"
-     inkscape:cy="40.65864"
+     inkscape:zoom="32"
+     inkscape:cx="42.34375"
+     inkscape:cy="56"
      inkscape:window-width="1734"
      inkscape:window-height="955"
-     inkscape:window-x="-32"
-     inkscape:window-y="39"
+     inkscape:window-x="0"
+     inkscape:window-y="31"
      inkscape:window-maximized="0"
      inkscape:current-layer="g0" />
   <g
@@ -64,7 +64,7 @@
     <path
        id="g0s2"
        inkscape:label="g0s2"
-       d="m 41.1905,54.6971 c -0.08497,3.643395 1.373967,7.818359 5.145714,9.058183 2.242853,0.856035 4.675923,0.785445 7.031786,0.961117"
+       d="M41.1905,50.8438 C41.1905,50.8438 41.1905,50.8438 41.1905,54.6971 C41.1055,58.3405 42.5645,62.5155 46.3362,63.7553 C48.5791,64.6113 51.0121,64.5407 53.368,64.7164"
        style="fill:none;stroke:#000000;stroke-width:1px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1" />
   </g>
 </svg>
