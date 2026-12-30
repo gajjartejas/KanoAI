@@ -224,7 +224,9 @@ const regroup = (parts, sansCounts) => {
   const ends = (counts) => counts.map(((sum) => (n) => (sum += n))(0));
   const partEnds = ends(parts.map((part) => part.strokes.length));
   const sansEnds = ends(sansCounts);
-  const boundaries = sansEnds.every((end) => partEnds.includes(end)) ? sansEnds : partEnds;
+  // Letters that the font spells out, such as દ્ભુ in Rasa, have more strokes than in Noto Sans. None may get lost.
+  const isSameLetter = sansEnds.at(-1) === partEnds.at(-1);
+  const boundaries = isSameLetter && sansEnds.every((end) => partEnds.includes(end)) ? sansEnds : partEnds;
   let start = 0;
   return boundaries.map((end) => {
     const last = partEnds.indexOf(end) + 1;
