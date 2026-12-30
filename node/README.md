@@ -81,6 +81,7 @@ Kano shows its letters in five stroke fonts. Noto Sans lives in `Kano/assets/svg
 node node/strokeFontSvgs.js outlines anek   # add outline-only files for letter shapes that have none
 node node/strokeFontSvgs.js assemble anek   # write the character SVGs into ../Kano
 node node/strokeFontSvgs.js check anek      # compare order, direction, centering and coverage with Noto Sans
+node node/strokeFontSvgs.js baselines       # write where each character stands on the writing line, for all five fonts
 ```
 
 Leave out the font to run a command for all four. `check` also writes `output/<folder>/compare.html`, which shows every character beside its Noto Sans version. After `assemble`, run `node post-install.js` in Kano.

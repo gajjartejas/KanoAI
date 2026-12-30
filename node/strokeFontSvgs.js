@@ -6,6 +6,7 @@
  *   outlines  writes an outline-only SVG for any letter shape that has none yet
  *   assemble  places the hand-drawn letter shapes into Kano/assets/svgs/<font>
  *   check     measures every character against Kano's Noto Sans reference SVG
+ *   baselines writes where every character stands on the writing line, in all five fonts
  */
 const fs = require("fs");
 const path = require("path");
@@ -92,6 +93,9 @@ const FONTS = {
     ownForms: ["ક્ષ", "ક્ષ્ય", "૬", "દ્ય", "દ્ધ", "શ્ર", "શ્વ", "શ્ચ"],
   },
 };
+
+/** The reference font. Its SVGs were drawn in Inkscape, so only `baselines` uses the font file. */
+const NOTO_SANS = { id: "noto_sans", file: "Noto_Sans_Gujarati/NotoSansGujarati-Light.ttf" };
 
 const round = (value) => Math.round(value * 100) / 100;
 
@@ -472,17 +476,46 @@ const check = async (font) => {
   console.log(`Side-by-side view: ${path.relative(ROOT, path.join(report, "compare.html"))}`);
 };
 
+/**
+ * The SVGs are cut to the ink, so they don't show where the baseline is. Worksheets need it for their writing lines.
+ * `letterHeight` is the height of ક, `baselines` the distance from the top of each SVG to the baseline.
+ */
+const baselines = async () => {
+  const fonts = [NOTO_SANS, ...Object.entries(FONTS).map(([id, font]) => ({ id, ...font }))];
+  const result = { fonts: fonts.map((font) => font.id), letterHeight: [], baselines: {} };
+  for (const font of fonts) {
+    for (const { svg, text, glyphs } of await shapeCharacters(font)) {
+      const top = Math.min(...glyphs.map((g) => g.bb.y1));
+      const height = Math.max(...glyphs.map((g) => g.bb.y2)) - top;
+      const file = font === NOTO_SANS ? path.join(KANO, "assets", svg) : fontPath(font, svg);
+      if (Math.abs(readSvg(file).height - height) > 0.5) throw new Error(`${file} doesn't have the size of the font`);
+      if (text === "ક") result.letterHeight.push(round(-top));
+      (result.baselines[svg] ??= []).push(round(-top));
+    }
+  }
+  const lines = Object.entries(result.baselines).map(([svg, tops]) => `    ${JSON.stringify(svg)}: [${tops.join(", ")}]`);
+  const file = path.join(KANO, "app/assets/lang/svgBaselines.json");
+  fs.writeFileSync(
+    file,
+    `{\n  "fonts": ${JSON.stringify(result.fonts).replace(/,/g, ", ")},\n  "letterHeight": [${result.letterHeight.join(", ")}],\n  "baselines": {\n${lines.join(",\n")}\n  }\n}\n`
+  );
+  console.log(`Wrote ${lines.length} baselines in ${fonts.length} fonts`);
+};
+
 const commands = { outlines, assemble, check };
 
 if (require.main === module) {
   const [, , name, id] = process.argv;
   const ids = id ? [id] : Object.keys(FONTS);
-  if (!commands[name] || !ids.every((item) => FONTS[item])) {
-    console.error(`Usage: node node/strokeFontSvgs.js ${Object.keys(commands).join("|")} [${Object.keys(FONTS).join("|")}]`);
+  if (name !== "baselines" && (!commands[name] || !ids.every((item) => FONTS[item]))) {
+    console.error(
+      `Usage: node node/strokeFontSvgs.js ${Object.keys(commands).join("|")} [${Object.keys(FONTS).join("|")}]\n       node node/strokeFontSvgs.js baselines`
+    );
     process.exitCode = 1;
   } else {
     (async () => {
-      for (const item of ids) await commands[name]({ id: item, ...FONTS[item] });
+      if (name === "baselines") await baselines();
+      else for (const item of ids) await commands[name]({ id: item, ...FONTS[item] });
     })().catch((error) => {
       console.error(error);
       process.exitCode = 1;
