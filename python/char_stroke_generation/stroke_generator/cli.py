@@ -30,7 +30,7 @@ def _find_repo_root() -> Path:
     return p.parent.parent.parent.parent
 
 REPO_ROOT = _find_repo_root()
-DEFAULT_FONT = str(REPO_ROOT / "fonts" / "Noto_Sans_Gujarati" / "NotoSansGujarati-Bold.ttf")
+DEFAULT_FONT = str(REPO_ROOT / "fonts" / "Noto_Serif_Gujarati" / "NotoSerifGujarati-Bold.ttf")
 DEFAULT_TEMPLATES = str(REPO_ROOT / "interpolate-svg" / "svgs")
 DEFAULT_RESOURCES = str(REPO_ROOT / "resources")
 

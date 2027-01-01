@@ -47,7 +47,7 @@ pip install -r requirements.txt
 #### Generate All 521 Characters & Numbers:
 ```bash
 python generate_strokes.py \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --output-dir generated_svgs/bold/ \
   --workers 4
 ```
@@ -55,7 +55,7 @@ python generate_strokes.py \
 #### Generate Only Numerals (0–100):
 ```bash
 python generate_strokes.py \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --output-dir generated_svgs/bold/ \
   --category numbers
 ```
@@ -63,7 +63,7 @@ python generate_strokes.py \
 #### Generate Only Barakhadi:
 ```bash
 python generate_strokes.py \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --output-dir generated_svgs/bold/ \
   --category barakhadi
 ```
@@ -71,7 +71,7 @@ python generate_strokes.py \
 #### Test a Single Character:
 ```bash
 python generate_strokes.py \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --char "ક" \
   --output-dir test_out/
 ```

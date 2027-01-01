@@ -76,7 +76,7 @@ def count_strokes_in_svg(svg_path: str) -> int:
 
 def main():
     root = get_repo_root()
-    font_path = str(root / "fonts" / "Noto_Sans_Gujarati" / "NotoSansGujarati-Bold.ttf")
+    font_path = str(root / "fonts" / "Noto_Serif_Gujarati" / "NotoSerifGujarati-Bold.ttf")
     templates_dir = root / "interpolate-svg" / "svgs"
     res_dir = root / "resources"
     docs_dir = root / "docs"

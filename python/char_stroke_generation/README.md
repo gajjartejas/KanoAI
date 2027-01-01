@@ -108,7 +108,7 @@ pip install -e python/char_stroke_generation/
 python python/char_stroke_generation/scripts/generate.py \
   --ref interpolate-svg/svgs/barakhadi/1_k/0_k.svg \
   --char "ક" \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --output output/ka_bold.svg
 ```
 
@@ -116,7 +116,7 @@ python python/char_stroke_generation/scripts/generate.py \
 ```bash
 PYTHONPATH=python/char_stroke_generation python -m stroke_generator.cli batch \
   --category all \
-  --font fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf \
+  --font fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf \
   --output-dir output/generated_svgs \
   --workers 8
 ```
@@ -152,7 +152,7 @@ from stroke_generator import (
 # Process a single character
 success = process_single_svg(
     ref_svg_path="interpolate-svg/svgs/barakhadi/1_k/0_k.svg",
-    font_path="fonts/Noto_Sans_Gujarati/NotoSansGujarati-Bold.ttf",
+    font_path="fonts/Noto_Serif_Gujarati/NotoSerifGujarati-Bold.ttf",
     text_string="ક",
     output_svg_path="output/ka.svg",
     target_font_scale=100.0,
