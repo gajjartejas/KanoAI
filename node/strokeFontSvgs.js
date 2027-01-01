@@ -525,4 +525,4 @@ if (require.main === module) {
   }
 }
 
-module.exports = { FONTS, readSvg, writeSvg, letterFile };
+module.exports = { FONTS, NOTO_SANS, readSvg, writeSvg, letterFile, regroup, measure };
