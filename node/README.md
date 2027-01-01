@@ -13,8 +13,10 @@ node/
 ├── index.js                # Generation entrypoint
 ├── harfbuzzSvg.js          # HarfBuzz OpenType shaping + SVG path renderer
 ├── jodaksharInterpolate.js # Interpolate stroke matching/transfer for conjuncts
+├── strokeFontSvgs.js       # Kano's character SVGs in the stroke fonts, from hand-drawn letter shapes
+├── allJodakshar.js         # All joined letters in the stroke fonts, from the same letter shapes
 ├── svgGeometry.js          # Affine transform, Bézier path transform, polygon containment
-├── jodakshar.test.js       # Node unit & asset validation tests (`npm test`)
+├── *.test.js               # Node unit & asset validation tests (`npm test`)
 └── README.md               # Documentation and usage instructions
 ```
 
@@ -93,6 +95,19 @@ fonttools varLib.instancer "AnekGujarati-VariableFont_wdth,wght.ttf" wdth=100 wg
 ```
 
 **Letters with their own form:** some fonts build a letter differently, such as દ્ભુ with a visible ્ in Rasa or ક્ષ with an open hook in Mukta Vaani. Their strokes follow the form of the font. They are listed as `ownForms` in `strokeFontSvgs.js`.
+
+### All joined letters
+
+`resources/jodakshar/all/<font>/` has an SVG for 1,261 joined letters in each of the five stroke fonts: the 62 of Kano's Jodakshar section (ids 1 to 62, copied as they are), every pair of the 34 consonants, and 102 longer ones that occur in Gujarati words. `index.json` lists them with their id, file and, for the longer ones, a word. Many of the pairs never occur in a word. Kano doesn't use this set yet.
+
+Their letter shapes are in `interpolate-svg/<folder>/` too, drawn by hand in the same way. For Noto Sans the folder is `noto_sans`; its plain letters come from Kano's SVGs.
+
+```bash
+node node/allJodakshar.js assemble anek   # write the SVGs from the letter shapes, Noto Sans first when you leave out the font
+node node/allJodakshar.js check anek      # measure every finished SVG
+```
+
+**Writing order:** first letter, second letter, then ્ર below and the small ર above. Where ન hangs below a shared stem, such as in પ્ન, the first letter goes up its stem, then comes the lower stem, then ન.
 
 ---
 
