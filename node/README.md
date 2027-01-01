@@ -98,7 +98,7 @@ fonttools varLib.instancer "AnekGujarati-VariableFont_wdth,wght.ttf" wdth=100 wg
 
 ### All joined letters
 
-`resources/jodakshar/all/<font>/` has an SVG for 1,261 joined letters in each of the five stroke fonts: the 62 of Kano's Jodakshar section (ids 1 to 62, copied as they are), every pair of the 34 consonants, and 102 longer ones that occur in Gujarati words. `index.json` lists them with their id, file and, for the longer ones, a word. Many of the pairs never occur in a word. Kano doesn't use this set yet.
+`resources/jodakshar/all/<font>/` has an SVG for 1,498 joined letters in each of the five stroke fonts: the 62 of Kano's Jodakshar section (ids 1 to 62, copied as they are), every pair of the 34 consonants, and 339 longer ones, from three to five consonants, that occur in Gujarati words, loanwords and names. Most come from a list of about 250,000 words, looked through by hand; joined letters that only came from misspelled words were left out. `index.json` lists them with their id, file and, for the longer ones, a word. Many of the pairs never occur in a word. Kano doesn't use this set yet.
 
 Their letter shapes are in `interpolate-svg/<folder>/` too, drawn by hand in the same way. For Noto Sans the folder is `noto_sans`; its plain letters come from Kano's SVGs.
 
